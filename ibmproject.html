@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Instagram UI – Pixel Style Clone (HTML + CSS)</title>
+<style>
+/* ===== RESET ===== */
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+body{
+  min-height:100vh;
+  background:linear-gradient(135deg,#ff6a00,#ee0979);
+}
+
+/* ===== APP WRAPPER ===== */
+.app{
+  width:92%;
+  margin:40px auto;
+  background:#fff;
+  border-radius:8px;
+  display:grid;
+  grid-template-columns:220px 1fr 280px;
+  overflow:hidden;
+}
+/*--> LEFT SIDEBAR --> */
+.left{
+  padding:20px;
+  border-right:1px solid #eee;
+}
+.left h2{
+  font-family:cursive;
+  margin-bottom:30px;
+}
+.profile{
+  text-align:center;
+  margin-bottom:30px;
+}
+.profile img{
+  width:70px;height:70px;border-radius:50%;
+}
+.profile h4{margin-top:10px;font-size:14px}
+.profile p{font-size:12px;color:gray}
+.stats{display:flex;justify-content:space-between;font-size:12px;margin-top:10px}
+.menu a{
+  display:block;
+  padding:10px 0;
+  color:#555;
+  text-decoration:none;
+  font-size:14px;
+}
+
+/* ===== CENTER ===== */
+.center{padding:20px}
+.top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:20px;
+}
+.search{
+  width:60%;
+  padding:8px 14px;
+  border-radius:20px;
+  border:1px solid #ddd;
+}
+.btn{
+  padding:8px 16px;
+  border:none;
+  color:white;
+  border-radius:20px;
+  background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af);
+}
+
+/* STORIES */
+.stories{display:flex;gap:15px;margin-bottom:25px}
+.story{text-align:center;font-size:12px}
+.story img{
+  width:60px;height:60px;border-radius:50%;
+  border:3px solid #e1306c;
+}
+
+/* POST */
+.post{
+  background:#fafafa;
+  border-radius:8px;
+  padding:15px;
+}
+.post-head{display:flex;align-items:center;gap:10px;font-size:13px}
+.post-head img{width:35px;height:35px;border-radius:50%}
+.post img.main-img{
+  width:100%;
+  border-radius:6px;
+  margin:10px 0;
+}
+.actions{
+  display:flex;
+  justify-content:space-between;
+  font-size:13px;
+  color:#555;
+}
+
+/* ===== RIGHT ===== */
+.right{padding:20px;border-left:1px solid #eee}
+.card{margin-bottom:20px}
+.card h4{margin-bottom:10px;font-size:14px}
+.trending img{width:100%;border-radius:6px;margin-bottom:8px}
+.sugg{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:13px}
+.sugg img{width:35px;height:35px;border-radius:50%}
+
+</style>
+</head>
+<body>
+
+<div class="app">
+
+  <!-- LEFT -->
+  <div class="left">
+    <h2>Instagram</h2>
+    <div class="profile">
+      <img src="kiaraadvani.jpg" />
+      <h4>kiaraadvani@211</h4>
+      <p>Mumbai</p>
+      <div class="stats">
+        <span>578<br>Posts</span>
+        <span>37.2k<br>Followers</span>
+        <span>989<br>Following</span>
+      </div>
+    </div>
+    <div class="menu">
+      <a href="#">Feed</a>
+      <a href="#">Explore</a>
+      <a href="#">My Favorites</a>
+      <a href="#">Direct</a>
+      <a href="#">IGTV</a>
+      <a href="#">Stats</a>
+      <a href="#">Setting</a>
+      <a href="#">Log out</a>
+    </div>
+  </div>
+
+  <!-- CENTER -->
+  <div class="center">
+    <div class="top">
+      <input class="search" placeholder="Search" />
+      <button class="btn">+ Create new Post</button>
+    </div>
+
+    <div class="stories">
+      <div class="story"><img src="elon_musk_royal_society.jpg"><p>Add story</p></div>
+      <div class="story"><img src="akshay.jpg"><p>iamakshay@21</p></div>
+      <div class="story"><img src="kiaraadvani.jpg"><p>kiaraadvani</p></div>
+      
+      <div class="story"><img src="arijit.jpg"><p>arijit</p></div>
+    </div>
+
+    <div class="post">
+      <div class="post-head">
+        <img src="https://i.pravatar.cc/100?img=12">
+        <b>krish singh</b> · lucknow, uttar pradesh
+      </div>
+      <img class="main-img" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" />
+      <div class="actions">
+        <span>❤ 28.5k Like</span>
+        <span>💬 33 Comment</span>
+        <span>↗ 134 Share</span>
+        <span>🔖 16 Saved</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="right">
+    <div class="card trending">
+      <h4>Trending Feeds</h4>
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+    </div>
+
+    <div class="card">
+      <h4>Suggestions for you</h4>
+      <div class="sugg"><img src="abhishek.jpg">Abhishek sharma</div>
+      <div class="sugg"><img src="rohit.jpg">Rohit sharma</div>
+      <div class="sugg"><img src="virat.jpg">virat</div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
